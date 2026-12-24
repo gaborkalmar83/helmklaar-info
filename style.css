@@ -1,0 +1,28 @@
+@font-face { font-family: Overpass; src: url(overpass-regular.ttf); font-weight: 400; }
+@font-face { font-family: Overpass; src: url(overpass-bold.ttf); font-weight: 700 900; }
+:root { --yellow: #F4B51C; --asphalt: #1B2024; --page: #DCD9D1; --plate: #F3F0E9; --soft: #4B5257; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--page); color: var(--asphalt); font: 18px/1.5 Overpass, sans-serif; }
+header, main, footer { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+header { padding-top: 24px; }
+a { color: inherit; }
+a:focus-visible { outline: 3px solid var(--asphalt); outline-offset: 3px; }
+.mark { display: inline-flex; align-items: center; gap: 12px; min-height: 48px; font-weight: 800; font-size: 22px; text-decoration: none; }
+.mark img { border-radius: 4px; }
+h1 { font-size: clamp(36px, 6vw, 64px); line-height: 1.04; font-weight: 900; margin: 0 0 20px; max-width: 13em; }
+h2 { font-size: 24px; line-height: 1.2; font-weight: 800; margin: 36px 0 6px; }
+p { margin: 0 0 12px; max-width: 38em; }
+.top, .two { display: grid; grid-template-columns: 1fr 300px; gap: 56px; align-items: center; padding: 48px 0; }
+.top p { font-size: 21px; }
+.shot { width: 300px; height: auto; border: 8px solid var(--asphalt); border-radius: 14px; box-shadow: 10px 14px 0 rgba(27, 32, 36, .22); }
+.tape { height: 22px; margin: 0 calc(50% - 50vw); background: repeating-linear-gradient(-45deg, var(--yellow) 0 26px, var(--asphalt) 26px 52px); }
+.langs { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 0 40px; padding: 40px 0; }
+.langs p { border-top: 3px solid var(--asphalt); padding: 12px 0 20px; }
+.langs b { display: block; font-weight: 800; }
+.note { background: var(--asphalt); color: var(--plate); padding: 28px; margin: 24px 0 48px; }
+.note p:last-child { margin: 0; }
+article { padding: 40px 0; }
+article h1 { font-size: clamp(34px, 5vw, 48px); }
+footer { padding-bottom: 40px; color: var(--soft); }
+footer a { display: inline-block; padding: 8px 16px 8px 0; }
+@media (max-width: 760px) { .top, .two { grid-template-columns: 1fr; padding: 32px 0; } .shot { margin: 0 auto; } }
